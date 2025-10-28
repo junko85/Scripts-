@@ -3,11 +3,11 @@
 # Desarrollado por Luis Hernandez Junco 
 
 # Configuración
-HOST="192.168.97.36"
-PORT="3306"
-USER="glpi"
-DATABASE="informacionti"
-BACKUP_DIR="/home/luish.junco/Escritorio/backup"
+HOST="IP DEL SERVIDOR"
+PORT="Puerto de escucha de mysql"
+USER="usuariode DB"
+DATABASE="Nombre de la Base de datos a exportar"
+BACKUP_DIR=" Directorio hacia donde deseas descargar la DB"
 MAX_DAYS=7  # Máximo de días para conservar backups
 DATE=$(date +%Y%m%d)
 OUTPUT_FILE="$BACKUP_DIR/$DATABASE-$DATE.sql"
